@@ -3,12 +3,17 @@
 #include <string>
 #include <cstring>
 #include <cstdio>
+#include <cstdlib>
 #include <cstdint>
+#include <dlfcn.h>
+
 using namespace std;
-#include "NepAU/UnityApi/api.cpp"
+
+#include "../NepAU/UnityApi/api.cpp"
+
 namespace NepSymbol {
     #define HOOKAU(offset, ptr, orig) MSHookFunction((void *)offset.getAddr(), (void *) ptr, (void **) &orig);
-    uintptr_t getLib(const char *library) {
+    inline uintptr_t getLib(const char *library) {
         char filename[0xFF] = {
             0
         },
@@ -35,7 +40,7 @@ namespace NepSymbol {
         }
         return address;
     }
-    const char* StringConvert(uintptr_t distance) {
+    inline const char* StringConvert(uintptr_t distance) {
     thread_local char buffer[32];
     snprintf(buffer, sizeof(buffer), "0x%llx",
              static_cast<unsigned long long>(distance));

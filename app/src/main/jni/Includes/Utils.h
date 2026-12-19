@@ -9,7 +9,8 @@
 #include <cstdlib>
 #include "Logger.h"
 
-typedef unsigned long DWORD;
+#include <cstdint>
+typedef uintptr_t DWORD;
 static uintptr_t libBase;
 
 bool isGameLibLoaded = false;

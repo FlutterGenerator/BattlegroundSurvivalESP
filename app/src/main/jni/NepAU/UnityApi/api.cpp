@@ -1,7 +1,16 @@
-#pragma once
-
 #include "structs.h"
+#include <cstdint>
 #include <dlfcn.h>
+
+#ifndef OBFUSCATE
+#define OBFUSCATE(str) str
+#endif
+
+#ifndef LOGI
+#define LOGI(...) ((void)0)
+#endif
+
+using DWORD = uintptr_t;
 
 typedef Il2CppClass *(*class_from_name_t)(const Il2CppImage *assembly, const char *name_space,
                                           const char *name);
@@ -31,7 +40,7 @@ class Field : FieldInfo {
         if ((type->attrs & 0x40) != 0)
             return false;
 
-        if (thread_static = offset == -1)
+        if ((thread_static = (offset == -1)))
             LOGI(OBFUSCATE("thread static fields is not supported!"));
 
         return true;
@@ -218,7 +227,7 @@ public:
     }
 };
 
-void *get_Method(const char *str) {
+inline void *get_Method(const char *str) {
     void *(*il2cpp_resolve_icall_0)(const char *str) = nullptr;
     void *h = nullptr;
     while (!h) {

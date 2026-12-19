@@ -3,8 +3,8 @@
 
 [![License Info](https://img.shields.io/badge/License-GPL--3.0-blue.svg?style=flat-square)](https://github.com/FlutterGenerator/BattlegroundSurvivalESP/blob/master/LICENSE)
 
-# Battleground Survival Version: (27) – 6
-**Google Play Release Date:** 12 August 2026
+# Battleground Survival Version: (29) – 7
+**Google Play Release Date:** 27 Nowember 2026
 
 ![](img1.jpg)
 ![](img2.jpg)

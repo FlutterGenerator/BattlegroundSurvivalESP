@@ -2,12 +2,11 @@
 
 #include "menu.h"
 #include "NepDraw.h"
-#include "NepAU/AutoUpdate.cpp"
-#include "hooks.h"
+#include "../hooks.h"
 #include "ESPManager.h"
-#include "Dobby/dobby.h"
-#include <Substrate/SubstrateHook.h>
-#include <Substrate/CydiaSubstrate.h>
+#include "../Dobby/dobby.h"
+#include "../Substrate/SubstrateHook.h"
+#include "../Substrate/CydiaSubstrate.h"
 
 ESPManager *espManager = nullptr;
 NepEsp es;

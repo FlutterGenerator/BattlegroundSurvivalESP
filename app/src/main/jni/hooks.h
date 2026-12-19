@@ -3,7 +3,6 @@
 #include <cstdint>
 #include <string>
 #include "Unity/Call_Unity.h"
-#include "NepAU/AutoUpdate.cpp"
 
 using namespace NepSymbol;
 

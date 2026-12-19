@@ -1,9 +1,23 @@
 #ifndef HENZRY_CHAMS
 #define HENZRY_CHAMS
+
+// GLES 2.0
 #include <GLES2/gl2.h>
+#include <GLES2/gl2ext.h>
+
+// GLES 3.0
+#include <GLES3/gl3.h>
+#include <GLES3/gl3ext.h>
+
+// GLES 3.1
+#include <GLES3/gl31.h>
+
+// GLES 3.2
+#include <GLES3/gl32.h>
+
 #include <dlfcn.h>
-#include <Substrate/SubstrateHook.h>
-#include <Substrate/CydiaSubstrate.h>
+#include "../Substrate/SubstrateHook.h"
+#include "../Substrate/CydiaSubstrate.h"
 
 static void *handle;
 static const char* shaderName;

@@ -4,7 +4,7 @@
 #include <mutex>
 #include <chrono>
 
-#include "Unity/Vector3.h" // Если Vector3.h отсутствует, подключи файл, где объявлен Vector3.
+#include "../Unity/Vector3.h" // Если Vector3.h отсутствует, подключи файл, где объявлен Vector3.
 
 // Функция определена в hooks.h или другом исходном файле.
 bool IsPlayerDead(void *player);

@@ -12,7 +12,7 @@
 #if defined(__aarch64__)
 #define HOOK_FN(target, replace, orig) A64HookFunction((void *)(target), (void *)(replace), (void **)(orig))
 #else
-#include <Substrate/SubstrateHook.h>
+#include "Substrate/SubstrateHook.h"
 #define HOOK_FN(target, replace, orig) MSHookFunction((void *)(target), (void *)(replace), (void **)(orig))
 #endif
 
